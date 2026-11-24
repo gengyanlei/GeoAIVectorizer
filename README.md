@@ -34,6 +34,7 @@
 | OpenCV | opencv-python 4.5 | opencv-python 5 |
 | Point symbol detection | Self-developed CV algorithm | N/A |
 | CUDA | 11.2 | 12.9 |
+| GPU memory requirement | 8G+ | 2G+ |
 | Geographic registration & projection | Not supported | Supported |
 | OCR capability | Professional model, full-image prediction | Professional model, tiled prediction, grayscale image prediction, ROI filtering |
 | Line vectorization | AI-OCR-assisted interference removal | More powerful line vectorization |
